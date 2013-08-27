@@ -26,8 +26,7 @@ FreeboxOS gère différents niveaux de permissions. Lorsqu'une application proc�
 ```bash
 fbxosctrl.py --regapp
 ```
-2. Ensuite, l'utilisateur doit valider la registration de cette application sur le touchpad du Freebox Serveur, en validant le 'Ok'.
-
+2. Ensuite, l'utilisateur doit valider la registration de cette application sur le touchpad du Freebox Serveur, en validant le 'Ok'.  
 En retour, l'application fbxosctrl va recevoir ces identifiants (track_id et app_token) qui seront sauvegardés un fichier fbxosctrl_registration.txt (dans le même répertoire que fbxosctrl.py).
 
 3. Configurer les permissions de fbxosctrl
@@ -40,7 +39,7 @@ Maintenant que la registration a été effectuée et que l'on dispose du fichier
 par défaut, fbxosctrl cherche le fichier fbxosctrl_registration.txt dans le répertoire courant.
 Le chemin du fichier peut être spécifié par l'option '-r'.
 
-## Exemples d'utilisation :
+## Exemples d'utilisation
 ```bash
 fbxosctrl.py -r /chemin/mon/fichier/fbxosctrl_registration.txt --wifistatus
 fbxosctrl.py -r /chemin/mon/fichier/fbxosctrl_registration.txt --wifioff
