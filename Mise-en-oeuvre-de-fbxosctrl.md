@@ -37,12 +37,12 @@ Donner les droits 'settings' à fbxosctrl, via l'interface web de FreeboxOS.
 Maintenant que la registration a été effectuée et que l'on dispose du fichier fbxosctrl_registration.txt contenant ces identifiants, il suffit de lancer l'outil avec la commande désirée.  
 **Nota :**  
 par défaut, fbxosctrl cherche le fichier fbxosctrl_registration.txt dans le répertoire courant.
-Le chemin du fichier peut être spécifié par l'option '-r'.
+Le chemin du fichier peut être spécifié par l'option '-c'.
 
 ## Exemples d'utilisation
 ```bash
-fbxosctrl.py -r /chemin/mon/fichier/fbxosctrl_registration.txt --wifistatus
-fbxosctrl.py -r /chemin/mon/fichier/fbxosctrl_registration.txt --wifioff
-fbxosctrl.py -r /chemin/mon/fichier/fbxosctrl_registration.txt --reboot
+fbxosctrl.py -c /chemin/mon/fichier/fbxosctrl_registration.txt --wifistatus
+fbxosctrl.py -c /chemin/mon/fichier/fbxosctrl_registration.txt --wifioff
+fbxosctrl.py -c /chemin/mon/fichier/fbxosctrl_registration.txt --reboot
 ```
 
