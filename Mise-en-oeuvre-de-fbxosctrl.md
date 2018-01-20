@@ -1,9 +1,8 @@
 # Installation
 
 Il suffit de télécharger le script fbxosctrl.py.  
-Cependant, il faudra installer au préalable les deux dépendances suivantes :
+Cependant, il faudra installer au préalable la dépendances suivante :
   * requests (apt-get install python-requests)
-  * simplejson (apt-get install python-simplejson)
 
 # Fonctionnement de l'API Freebox OS
 
@@ -37,12 +36,11 @@ Donner les droits 'settings' à fbxosctrl, via l'interface web de FreeboxOS.
 Maintenant que la registration a été effectuée et que l'on dispose du fichier fbxosctrl_registration.txt contenant ces identifiants, il suffit de lancer l'outil avec la commande désirée.  
 **Nota :**  
 par défaut, fbxosctrl cherche le fichier fbxosctrl_registration.txt dans le répertoire courant.
-Le chemin du fichier peut être spécifié par l'option '-c'.
 
 ## Exemples d'utilisation
 ```bash
-fbxosctrl.py -c /chemin/mon/fichier/fbxosctrl_registration.txt --wifistatus
-fbxosctrl.py -c /chemin/mon/fichier/fbxosctrl_registration.txt --wifioff
-fbxosctrl.py -c /chemin/mon/fichier/fbxosctrl_registration.txt --reboot
+fbxosctrl.py --wifistatus
+fbxosctrl.py --wifioff
+fbxosctrl.py --reboot
 ```
 
